@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A romantic Valentine's Day digital gift">
+    <title>Happy Valentine's Day, My Love ❤️</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="heart-icon">❤️</span>
+                <span class="nav-title">My Love</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#story" class="nav-link">Our Story</a></li>
+                <li><a href="#memories" class="nav-link">Memories</a></li>
+                <li><a href="#quiz" class="nav-link">Love Quiz</a></li>
+                <li><a href="#reasons" class="nav-link">Reasons</a></li>
+                <li><a href="#proposal" class="nav-link">Proposal</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Music Toggle Button -->
+    <button class="music-toggle" id="musicToggle" title="Toggle Music">
+        <span class="music-icon">🔇</span>
+    </button>
+
+    <!-- Section 1: Hero Landing -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title glowing-text">My Love</h1>
+            <div class="hero-subtitle">
+                <span id="typedText"></span>
+            </div>
+            <button class="hero-btn" id="heroBtn">
+                Click Here, My Love ❤️
+            </button>
+        </div>
+        <audio id="bgMusic" loop>
+            <source src="assets/music/romantic-song.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <!-- Section 2: Love Story Timeline -->
+    <section id="story" class="timeline-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Love Story</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">February 2024</div>
+                        <h3>First Meeting</h3>
+                        <div class="timeline-image">
+                            <img src="assets/images/timeline/meeting.jpg" alt="First Meeting" loading="lazy">
+                        </div>
+                        <p>The moment our eyes met, I knew my life would never be the same. You walked into my world and
+                            filled it with light.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">February 2024</div>
+                        <h3>First Message</h3>
+                        <div class="timeline-image">
+                            <img src="assets/images/timeline/message.jpg" alt="First Message" loading="lazy">
+                        </div>
+                        <p>That nervous first text that started everything. Little did I know those simple words would
+                            lead to endless conversations.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">March 2024</div>
+                        <h3>First Call</h3>
+                        <div class="timeline-image">
+                            <img src="assets/images/timeline/date.jpg" alt="First Date" loading="lazy">
+                        </div>
+                        <p>Coffee turned into hours of laughter and connection. I never wanted that day to end.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">June 2024</div>
+                        <h3>Special Trip</h3>
+                        <div class="timeline-image">
+                            <img src="assets/images/timeline/trip.jpg" alt="Special Trip" loading="lazy">
+                        </div>
+                        <p>Our adventure together, creating memories that will last forever. Every moment with you is an
+                            adventure.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">September 2024</div>
+                        <h3>Favorite Memory</h3>
+                        <div class="timeline-image">
+                            <img src="assets/images/timeline/memory.jpg" alt="Favorite Memory" loading="lazy">
+                        </div>
+                        <p>That perfect day when everything felt magical. Dancing in the rain, laughing until our sides
+                            hurt.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">February 14, 2026</div>
+                        <h3>Today</h3>
+                        <div class="timeline-image">
+                            <img src="assets/images/timeline/today.jpg" alt="Today" loading="lazy">
+                        </div>
+                        <p>Here we are, and my love for you grows stronger every single day. This is just the beginning
+                            of our forever.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Memory Gallery -->
+    <section id="memories" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Beautiful Memories</h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <button class="modal-nav modal-prev" id="modalPrev">‹</button>
+            <button class="modal-nav modal-next" id="modalNext">›</button>
+            <img src="" alt="" id="modalImage">
+            <div class="modal-info">
+                <div class="modal-date" id="modalDate"></div>
+                <div class="modal-location" id="modalLocation"></div>
+                <p class="modal-caption" id="modalCaption"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 4: Love Quiz -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">How Well Do You Know Us?</h2>
+            <div class="quiz-container" id="quizContainer">
+                <div class="quiz-card">
+                    <div class="quiz-progress">
+                        <span id="quizProgress">Question 1 of 5</span>
+                    </div>
+                    <h3 class="quiz-question" id="quizQuestion"></h3>
+                    <div class="quiz-options" id="quizOptions"></div>
+                </div>
+                <div class="quiz-result hidden" id="quizResult">
+                    <div class="result-icon">❤️</div>
+                    <h3 id="resultTitle"></h3>
+                    <p id="resultMessage"></p>
+                    <button class="quiz-restart" id="quizRestart">Take Quiz Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Love Letter -->
+    <section id="letter" class="letter-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">A Letter For You</h2>
+            <div class="envelope-container" id="envelopeContainer">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body">
+                        <div class="heart-seal">❤️</div>
+                    </div>
+                </div>
+                <p class="envelope-hint">Click to open</p>
+            </div>
+            <div class="letter-content hidden" id="letterContent">
+                <div class="letter-paper">
+                    <div class="letter-text" id="letterText"></div>
+                    <div class="letter-signature">
+                        <p>Forever yours,</p>
+                        <p class="signature">Your Love</p>
+                    </div>
+                </div>
+                <button class="letter-close" id="letterClose">Close Letter</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Reasons Why I Love You -->
+    <section id="reasons" class="reasons-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Why I Love You</h2>
+            <div class="reasons-container">
+                <div class="reason-display" id="reasonDisplay">
+                    <p class="reason-text" id="reasonText">Click the button to discover why you're so special to me ❤️
+                    </p>
+                </div>
+                <button class="reason-btn" id="reasonBtn">
+                    Tell Me Why You Love Me ❤️
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Music Player -->
+    <div class="music-player" id="musicPlayer">
+        <div class="player-header">
+            <span class="player-icon">🎵</span>
+            <span class="player-title" id="playerTitle">Our Song</span>
+        </div>
+        <div class="player-controls">
+            <button class="player-btn" id="playerPlayPause">
+                <span class="play-icon">▶️</span>
+            </button>
+            <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="50">
+            <span class="volume-icon">🔊</span>
+        </div>
+        <div class="waveform" id="waveform">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+
+    <!-- Section 8: Proposal -->
+    <section id="proposal" class="proposal-section">
+        <div class="proposal-content">
+            <h2 class="proposal-question glowing-text">Will You Be My Valentine?</h2>
+            <div class="proposal-buttons">
+                <button class="proposal-btn btn-yes" id="btnYes">YES ❤️</button>
+                <button class="proposal-btn btn-no" id="btnNo">Absolutely Yes ❤️</button>
+            </div>
+        </div>
+        <div class="proposal-success hidden" id="proposalSuccess">
+            <div class="success-content">
+                <h2 class="success-title">You just made me the happiest person alive! 💕</h2>
+                <p class="success-message">I promise to love you more with each passing day, to make you smile, to be
+                    your best friend, and to cherish every moment we share together.</p>
+                <div class="heart-animation">❤️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Easter Egg Message -->
+    <div class="easter-egg hidden" id="easterEgg">
+        <div class="easter-egg-content">
+            <h3>You found the secret! 💝</h3>
+            <p>You're not just my Valentine, you're my everything. Every day with you is a gift I treasure.</p>
+            <button class="easter-egg-close" id="easterEggClose">Close</button>
+        </div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.16"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/quiz.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
